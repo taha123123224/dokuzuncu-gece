@@ -6,10 +6,12 @@ Türkçe, hikâyeli korku oyunu. Windows 10 ve 11 (64 bit).
 
 **[Oyunu indir](https://github.com/taha123123224/dokuzuncu-gece/releases/latest/download/Dokuzuncu_Gece_Kurulum.exe)**
 
+2.0 kuruluysa **[güncelleme dosyası](https://github.com/taha123123224/dokuzuncu-gece/releases/latest/download/Dokuzuncu_Gece_Guncelleme.exe)** yeter.
+
 Dosyayı indir, çift tıkla, kur. Oyunun tamamı bu tek dosyanın içinde.
 
 Windows "bilinmeyen yayıncı" uyarısı verirse Ek bilgi, sonra Yine de çalıştır.
 
-Oyunda kan, ani korkutma ve yanıp sönen ışıklar var.
+Oyunda kan, ani korkutma ve yanıp sönen ışıklar var. Işığa duyarlı epilepsisi olanlar oynamamalıdır.
 
 Tüm hakları TAHALAYER GAME şirketine aittir.
