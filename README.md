@@ -15,3 +15,5 @@ Windows "bilinmeyen yayıncı" uyarısı verirse Ek bilgi, sonra Yine de çalı�
 Oyunda kan, ani korkutma ve yanıp sönen ışıklar var. Işığa duyarlı epilepsisi olanlar oynamamalıdır.
 
 Tüm hakları TAHALAYER GAME şirketine aittir.
+
+Selim'in arabası: "[Old Car - VAZ 2107](https://sketchfab.com/3d-models/old-car-vaz-2107-91270dab9d1a47c7ba7ffaaf8c8b0beb)", Arkady Gribachev, CC BY 4.0. Rengi ve plakası değiştirildi.

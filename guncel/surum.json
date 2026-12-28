@@ -1,14 +1,23 @@
 {
-  "surum": "2.1.2",
+  "surum": "2.2.0",
   "zorunlu": true,
-  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_020102.pck",
-  "boyut": 205671072,
-  "sha256": "bd3fe785838b9eb83f90f9589cd042f6a5d8f963884d51a5b3c465d7e738511e",
+  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_020200.pck",
+  "boyut": 421895492,
+  "sha256": "afe56d0c40e9d1ac791de5f34dc4ce333ff067857fbd47e2190c23dcb1b64e26",
   "fark": {
-    "taban": "2.1.1",
-    "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_020102f.pck",
-    "boyut": 198876,
-    "sha256": "7f3a44859aab26f23c6f808354907fb99130ee5e7d0e986906c508d98827b44e"
+    "taban": "2.1.2",
+    "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_020200f.pck",
+    "boyut": 244126832,
+    "sha256": "006ceab2c7b20514ffe87dbe678e08f122dc79369aba4d517ebca2bd23a3d8a5"
   },
-  "notlar": ["Güvenlik düzeltmeleri", "Bölümlerin kendiliğinden ilerlemesi düzeldi", "Bundan sonraki güncellemeler zorunlu"]
+  "notlar": [
+    "Evin eski sahipleri Halit ve Nermin, yedi yeni sahnede görünüyor",
+    "Selim'in gerçek arabası ve taş, ahşap, kiremit dokulu yeni ev dışı",
+    "Bodrum, kuyu ve fener ışığı baştan yapıldı",
+    "Menü, görev kartları ve karar ekranları eski kâğıt görünümünde",
+    "Bayılma sahnesi yenilendi, kâbusta sesler yükselip alçalıyor",
+    "Mutfak ve salon ferahladı, geçilemeyen yerler açıldı",
+    "\"Olayları sırala\" düzeldi, kâğıtlar fareyle sürükleniyor",
+    "Oyun açıkken yeni sürüm çıkarsa haber veriliyor"
+  ]
 }
