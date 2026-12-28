@@ -1,7 +1,7 @@
 {
-  "surum": "2.1.0",
-  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_020100.pck",
-  "boyut": 205556660,
-  "sha256": "567d4334c8842d870993e789ecdb6fbbd6c93f9ad541c1756473ea2373696141",
-  "notlar": ["Bodrum baştan yapıldı", "Kapıların ardı artık güvenli değil", "Uyurgezer sahnesi yenilendi", "Mutfak büyüdü", "Derinlikli taş, tuğla ve gölgeler"]
+  "surum": "2.1.1",
+  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_020101.pck",
+  "boyut": 205663584,
+  "sha256": "56a3621375cc28138fbbe46db309b2a591388b926298f3830ea5b908ee877c69",
+  "notlar": ["Güncellemeler artık ana menüde", "Güncelle düğmesi: indir, kur, yeniden başlat"]
 }

@@ -13,11 +13,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Birleştir ve doğrula
         run: |
-          cat parca/kurulum.* > Dokuzuncu_Gece_Kurulum.exe
-          rm -rf parca/kurulum.*
-          cat parca/yama.* > yama_020100.pck
-          cat parca/guncelleme.* > Dokuzuncu_Gece_Guncelleme.exe
-          rm -rf parca/yama.* parca/guncelleme.*
+          for d in parca/*.00; do t=$(basename "${d%.00}"); cat "parca/$t."[0-9][0-9] > "$t"; rm -f "parca/$t."[0-9][0-9]; done
           sha256sum -c parca/SHA256.txt
       - name: Yayınla
         env:
@@ -25,4 +21,4 @@ jobs:
         run: |
           S=$(cat parca/SURUM.txt)
           gh release view "$S" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create "$S" -R "$GITHUB_REPOSITORY" --target main --title "Dokuzuncu Gece ${S#v}" --notes-file parca/NOT.md
-          gh release upload "$S" Dokuzuncu_Gece_Kurulum.exe Dokuzuncu_Gece_Guncelleme.exe yama_020100.pck -R "$GITHUB_REPOSITORY" --clobber
+          gh release upload "$S" $(awk '{print $2}' parca/SHA256.txt) -R "$GITHUB_REPOSITORY" --clobber
