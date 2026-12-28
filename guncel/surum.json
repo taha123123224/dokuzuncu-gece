@@ -1,7 +1,14 @@
 {
-  "surum": "2.1.1",
-  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_020101.pck",
-  "boyut": 205663584,
-  "sha256": "56a3621375cc28138fbbe46db309b2a591388b926298f3830ea5b908ee877c69",
-  "notlar": ["Güncellemeler artık ana menüde", "Güncelle düğmesi: indir, kur, yeniden başlat"]
+  "surum": "2.1.2",
+  "zorunlu": true,
+  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_020102.pck",
+  "boyut": 205671072,
+  "sha256": "bd3fe785838b9eb83f90f9589cd042f6a5d8f963884d51a5b3c465d7e738511e",
+  "fark": {
+    "taban": "2.1.1",
+    "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_020102f.pck",
+    "boyut": 198876,
+    "sha256": "7f3a44859aab26f23c6f808354907fb99130ee5e7d0e986906c508d98827b44e"
+  },
+  "notlar": ["Güvenlik düzeltmeleri", "Bölümlerin kendiliğinden ilerlemesi düzeldi", "Bundan sonraki güncellemeler zorunlu"]
 }
