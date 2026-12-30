@@ -1,22 +1,22 @@
 {
-  "surum": "2.5.1",
+  "surum": "2.6.0",
   "zorunlu": true,
-  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_020501.pck",
-  "boyut": 598450824,
-  "sha256": "565d85b5f51586f1f652d9057ea7907fd9ff6308c6f65833b0b3f1a1342bb969",
+  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_020600.pck",
+  "boyut": 612895580,
+  "sha256": "99be87c2b3fef8d31e7e23a710846f32b874ae793990451482a14d321ec7b67f",
   "fark": {
     "taban": "2.2.0",
-    "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_020501f.pck",
-    "boyut": 211667180,
-    "sha256": "73a3c7fbda9f32e68ea74f997c84a882a8bd0bd7433b52e10323451c5b7c6651"
+    "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_020600f.pck",
+    "boyut": 226128916,
+    "sha256": "a9bf4540fd223c1360f126896a442795f155988f1bf7ba8368c79a3fe0bff125"
   },
   "notlar": [
+    "Çatı katı baştan yapıldı: porselen bebekler, döşeli bebek evi, yanan lambalar",
+    "Bebeklerin kuralı var: baktığın yürümez, sırayla gelirler, ışığa giremezler",
+    "Bebek arkana gelince önce nefesini duyarsın, dönüp bakınca durur",
+    "Bebekleri yerleştirirken ipucu yazıyor, doğru koyduğun yerinde kalıyor",
     "Masaüstü simgesi artık canavarın yüzü",
     "Bölüm aralarındaki yazılar siyah ekranda, modern ve animasyonlu",
-    "Giriş filmi yenilendi: araba içi, telsiz konuşması ve ışıklar",
-    "Selim artık kapı kolunu tutup kapıyı eliyle açıyor",
-    "Olay yeri baştan yapıldı: ceset, örtü ve kan daha gerçekçi",
-    "Bütün halılar ve aynalar yenilendi",
-    "Elindeki fener, kutu ve telefon aynada görünüyor"
+    "Giriş filmi yenilendi: araba içi, telsiz konuşması ve ışıklar"
   ]
 }
