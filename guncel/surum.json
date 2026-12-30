@@ -1,22 +1,22 @@
 {
-  "surum": "2.6.0",
+  "surum": "2.6.1",
   "zorunlu": true,
-  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_020600.pck",
-  "boyut": 612895580,
-  "sha256": "99be87c2b3fef8d31e7e23a710846f32b874ae793990451482a14d321ec7b67f",
+  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_020601.pck",
+  "boyut": 612906912,
+  "sha256": "95b4d39732619541445a9694764cb880731e6a4700c7ffa1dc16557a141ca6d7",
   "fark": {
     "taban": "2.2.0",
-    "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_020600f.pck",
-    "boyut": 226128916,
-    "sha256": "a9bf4540fd223c1360f126896a442795f155988f1bf7ba8368c79a3fe0bff125"
+    "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_020601f.pck",
+    "boyut": 226150992,
+    "sha256": "e674a4bff0eb0d4197858c5e1bfce00628e5f5bc9596c4a72daec9b2e491ee19"
   },
   "notlar": [
+    "Gerçek eve dön: artık 4 tur, yanılınca sayın silinmiyor",
+    "Zorlanınca ev yardım ediyor: önce nereye bakacağını söylüyor, sonra yanlışın üstünde ışık bırakıyor",
+    "Evin doğru hâli defterinde yazılı",
     "Çatı katı baştan yapıldı: porselen bebekler, döşeli bebek evi, yanan lambalar",
     "Bebeklerin kuralı var: baktığın yürümez, sırayla gelirler, ışığa giremezler",
     "Bebek arkana gelince önce nefesini duyarsın, dönüp bakınca durur",
-    "Bebekleri yerleştirirken ipucu yazıyor, doğru koyduğun yerinde kalıyor",
-    "Masaüstü simgesi artık canavarın yüzü",
-    "Bölüm aralarındaki yazılar siyah ekranda, modern ve animasyonlu",
-    "Giriş filmi yenilendi: araba içi, telsiz konuşması ve ışıklar"
+    "Bebekleri yerleştirirken ipucu yazıyor, doğru koyduğun yerinde kalıyor"
   ]
 }
