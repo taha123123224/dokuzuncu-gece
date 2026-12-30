@@ -1,21 +1,22 @@
 {
-  "surum": "2.3.0",
+  "surum": "2.5.0",
   "zorunlu": true,
-  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_020300.pck",
-  "boyut": 452103104,
-  "sha256": "0b559a31cb1f6e628939c3bb4194ffddf1dd545fd08d87b6f64294287d25b527",
+  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_020500.pck",
+  "boyut": 598272584,
+  "sha256": "905cc46ab30dbb9afb04fc47accb2d7537e16b178a9bf4ee555113fbf57f5559",
   "fark": {
     "taban": "2.2.0",
-    "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_020300f.pck",
-    "boyut": 56069180,
-    "sha256": "1a0ef650ec41ee43450eaa93f8d91dfbb7bc907cb9301f610a380a49f079159f"
+    "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_020500f.pck",
+    "boyut": 211488940,
+    "sha256": "c67845ac90b1236d9d7a3f93b160180f6be1aba8007b9ff1bc4dc738a6f8e68a"
   },
   "notlar": [
-    "Evin bütün ışıkları yenilendi: masa lambaları, sıcak ışık adaları, derin gölgeler",
-    "Sinema filmi gibi yeni renkler",
-    "Kerem'in ve diğer karakterlerin yüzleri daha gerçekçi",
-    "Elif'in bakışı nefesiyle ve adımıyla canlı hareket ediyor",
-    "Yüze yakın duvarlar film merceği gibi bulanıklaşıyor",
-    "Canavar karanlıkta daha çok bir karaltı gibi görünüyor"
+    "Giriş filmi yenilendi: araba içi, telsiz konuşması ve ışıklar",
+    "Selim artık kapı kolunu tutup kapıyı eliyle açıyor",
+    "Olay yeri baştan yapıldı: ceset, örtü ve kan daha gerçekçi",
+    "Bütün halılar ve aynalar yenilendi",
+    "Elindeki fener, kutu ve telefon aynada görünüyor",
+    "Eller daha ayrıntılı, fener avuca oturuyor",
+    "Bütün odalar denetlendi: yanlış duran eşya ve lambalar düzeltildi"
   ]
 }
