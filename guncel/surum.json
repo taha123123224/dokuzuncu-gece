@@ -1,21 +1,21 @@
 {
-  "surum": "2.2.2",
+  "surum": "2.3.0",
   "zorunlu": true,
-  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_020202.pck",
-  "boyut": 434550096,
-  "sha256": "afba61432146ca89f6fc40a620df47d59a366f2294b5f8ef5fc90efc454ecfd2",
+  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_020300.pck",
+  "boyut": 452103104,
+  "sha256": "0b559a31cb1f6e628939c3bb4194ffddf1dd545fd08d87b6f64294287d25b527",
   "fark": {
     "taban": "2.2.0",
-    "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_020202f.pck",
-    "boyut": 27158588,
-    "sha256": "7e72b660682c47dea1291b1be0e68c4fe052640d05642287de24e05829dd9e5d"
+    "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_020300f.pck",
+    "boyut": 56069180,
+    "sha256": "1a0ef650ec41ee43450eaa93f8d91dfbb7bc907cb9301f610a380a49f079159f"
   },
   "notlar": [
-    "Buzdolabından anahtarı alırken oyunu donduran hata giderildi",
-    "Elif kameradaki gölgeyi görünce korkup Kerem'in yanına koşuyor",
-    "Kerem artık yatağa gelip gerçekten uyuyor, yatış duruşu yenilendi",
-    "Yorgan yatağa ve Kerem'in üzerine oturuyor, havada durmuyor",
-    "Kerem'in yürüyüşü gerçek insan hareketleriyle yenilendi",
-    "Giriş ekranları ve TAHALAYER GAME logosu yeniden tasarlandı"
+    "Evin bütün ışıkları yenilendi: masa lambaları, sıcak ışık adaları, derin gölgeler",
+    "Sinema filmi gibi yeni renkler",
+    "Kerem'in ve diğer karakterlerin yüzleri daha gerçekçi",
+    "Elif'in bakışı nefesiyle ve adımıyla canlı hareket ediyor",
+    "Yüze yakın duvarlar film merceği gibi bulanıklaşıyor",
+    "Canavar karanlıkta daha çok bir karaltı gibi görünüyor"
   ]
 }
