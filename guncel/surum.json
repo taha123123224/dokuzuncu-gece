@@ -1,22 +1,22 @@
 {
-  "surum": "2.6.1",
+  "surum": "2.6.2",
   "zorunlu": true,
-  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_020601.pck",
-  "boyut": 612906912,
-  "sha256": "95b4d39732619541445a9694764cb880731e6a4700c7ffa1dc16557a141ca6d7",
+  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_020602.pck",
+  "boyut": 612945836,
+  "sha256": "874b501cd70bfff0c6d96af82829de71fead227f94dc46fdc21b047e612a5593",
   "fark": {
     "taban": "2.2.0",
-    "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_020601f.pck",
-    "boyut": 226150992,
-    "sha256": "e674a4bff0eb0d4197858c5e1bfce00628e5f5bc9596c4a72daec9b2e491ee19"
+    "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_020602f.pck",
+    "boyut": 226085884,
+    "sha256": "aedd6c5012297ef4f1db052de7adffaa435e0f1920bb8108135d81793aeb2524"
   },
   "notlar": [
+    "Güncelleme denetimi yenilendi: oyun açılır açılmaz bakıyor",
+    "İndirme yarıda kesilirse kaldığı yerden sürüyor",
+    "Bölüm aralarındaki yazı oyunun kendi yazısıyla harf harf çıkıyor",
     "Gerçek eve dön: artık 4 tur, yanılınca sayın silinmiyor",
     "Zorlanınca ev yardım ediyor: önce nereye bakacağını söylüyor, sonra yanlışın üstünde ışık bırakıyor",
     "Evin doğru hâli defterinde yazılı",
-    "Çatı katı baştan yapıldı: porselen bebekler, döşeli bebek evi, yanan lambalar",
-    "Bebeklerin kuralı var: baktığın yürümez, sırayla gelirler, ışığa giremezler",
-    "Bebek arkana gelince önce nefesini duyarsın, dönüp bakınca durur",
-    "Bebekleri yerleştirirken ipucu yazıyor, doğru koyduğun yerinde kalıyor"
+    "Çatı katı baştan yapıldı: porselen bebekler, döşeli bebek evi, yanan lambalar"
   ]
 }
