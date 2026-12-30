@@ -1,22 +1,21 @@
 {
-  "surum": "2.2.1",
+  "surum": "2.2.2",
   "zorunlu": true,
-  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_020201.pck",
-  "boyut": 428010964,
-  "sha256": "cf39157a8a3a02600bd2a04fd6200188a505e9a28ce65ff438b18408c0eba251",
+  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_020202.pck",
+  "boyut": 434550096,
+  "sha256": "afba61432146ca89f6fc40a620df47d59a366f2294b5f8ef5fc90efc454ecfd2",
   "fark": {
     "taban": "2.2.0",
-    "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_020201f.pck",
-    "boyut": 10306164,
-    "sha256": "417244251a9ae653f47918f8eaeefd48af91f938c995a632b237dc958aaf6206"
+    "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_020202f.pck",
+    "boyut": 27158588,
+    "sha256": "7e72b660682c47dea1291b1be0e68c4fe052640d05642287de24e05829dd9e5d"
   },
   "notlar": [
-    "Oyunu sahnelerde kapatabilen ekran kartı hatası giderildi",
-    "Oyun beklenmedik kapanırsa sonraki açılışta güvenli mod devreye giriyor",
-    "Görev kartı küçüldü, bütün yazılar oyunun başlık yazısıyla aynı",
-    "Ana menü eski düzenine döndü",
-    "Selim arabasını artık gerçekten kendisi kullanıyor",
-    "Çalışma odasında havada duran eşyalar düzeldi, duvarlara tablolar geldi",
-    "Salona yeni döküm soba, kömür kovası ve maşa eklendi"
+    "Buzdolabından anahtarı alırken oyunu donduran hata giderildi",
+    "Elif kameradaki gölgeyi görünce korkup Kerem'in yanına koşuyor",
+    "Kerem artık yatağa gelip gerçekten uyuyor, yatış duruşu yenilendi",
+    "Yorgan yatağa ve Kerem'in üzerine oturuyor, havada durmuyor",
+    "Kerem'in yürüyüşü gerçek insan hareketleriyle yenilendi",
+    "Giriş ekranları ve TAHALAYER GAME logosu yeniden tasarlandı"
   ]
 }
