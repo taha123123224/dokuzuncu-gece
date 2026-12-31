@@ -1,22 +1,23 @@
 {
-  "surum": "2.6.2",
+  "surum": "3.0.0",
   "zorunlu": true,
-  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_020602.pck",
-  "boyut": 612945836,
-  "sha256": "874b501cd70bfff0c6d96af82829de71fead227f94dc46fdc21b047e612a5593",
+  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030000.pck",
+  "boyut": 637151364,
+  "sha256": "fd10ac621b3dc6240d8147146ac24d1974349e2571199f28dd511d7ebff374b4",
   "fark": {
     "taban": "2.2.0",
-    "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_020602f.pck",
-    "boyut": 226085884,
-    "sha256": "aedd6c5012297ef4f1db052de7adffaa435e0f1920bb8108135d81793aeb2524"
+    "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030000f.pck",
+    "boyut": 251124804,
+    "sha256": "2c42c25411670c990ff703e41fec20b1af4e584812ed205470fb6cb69f2dedd5"
   },
   "notlar": [
-    "Güncelleme denetimi yenilendi: oyun açılır açılmaz bakıyor",
-    "İndirme yarıda kesilirse kaldığı yerden sürüyor",
-    "Bölüm aralarındaki yazı oyunun kendi yazısıyla harf harf çıkıyor",
-    "Gerçek eve dön: artık 4 tur, yanılınca sayın silinmiyor",
-    "Zorlanınca ev yardım ediyor: önce nereye bakacağını söylüyor, sonra yanlışın üstünde ışık bırakıyor",
-    "Evin doğru hâli defterinde yazılı",
-    "Çatı katı baştan yapıldı: porselen bebekler, döşeli bebek evi, yanan lambalar"
+    "Dedektifin elleri baştan yapıldı; kapıları artık elinle, kolundan tutup açıyorsun",
+    "Olay yeri baştan kuruldu: diz çöküp uzanıyor, örtüyü elinle kaldırıyorsun",
+    "Fener yakındaki yüzeyde beyaz patlamıyor, huzmesi yumuşadı",
+    "Korkunca geri kaçıyor, elini kaldırıyor, uzun süre titriyorsun",
+    "Canavarın teni yenilendi; beklemediğin yeni bir yerde çıkıyor",
+    "Yatış, bayılma ve kapı geçişleri kendi gözünden",
+    "Sesler duvar ve kapı ardından boğuk geliyor, odaya göre yankılanıyor",
+    "Boş oda zamanı gelmeden açılmıyor; olayları sıralama ekranı kolaylaştı"
   ]
 }
