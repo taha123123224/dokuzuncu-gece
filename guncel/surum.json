@@ -1,21 +1,20 @@
 {
-  "surum": "3.0.1",
+  "surum": "3.0.2",
   "zorunlu": true,
-  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030001.pck",
-  "boyut": 680444280,
-  "sha256": "d5f22ea7f71b942f855273fdbae902e48c8d3d97088437817d9cc47fa4ee2c95",
+  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030002.pck",
+  "boyut": 680393988,
+  "sha256": "432c2322a4c3eb55f1ed050f6978f0452e24c8dd4e033d981f785789f1dd130b",
   "fark": {
     "taban": "2.2.0",
-    "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030001f.pck",
-    "boyut": 294307776,
-    "sha256": "7f11d5508b777428b5c95f4de1c4ff4284fdac23a0d12fea6833de81d6c84323"
+    "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030002f.pck",
+    "boyut": 294367428,
+    "sha256": "ce43ab99ac0b7c03f1f80009e999e9b8553855c3b81696f9bc98ca900904f21e"
   },
   "notlar": [
-    "Kapılar artık avuçla itilerek açılıyor; el kapıyla birlikte dönüyor",
-    "Selim ve Elif'in elleri, bilekleri ve kolları baştan yapıldı",
-    "Kol her zaman omuza bağlı; dirsek boşlukta kalmıyor",
-    "Fener kapalıyken kapıyı iki elinle itiyorsun",
-    "Kilitli kapıya iki kez yükleniyorsun; açık kapıyı kolundan kapatıyorsun",
-    "Bodrum, çatı ve gizli kapı sahneleri de aynı hareketi kullanıyor"
+    "Karakterlerin ayakları yere basıyor, yürürken kaymıyor",
+    "Merdivende her ayak basamağa oturuyor",
+    "Kerem ve Elif konuşurken başı ve gözleriyle sana bakıyor",
+    "Bacak hareketi yürüme hızına uyuyor; geri yürüyüş aynada da doğru",
+    "Kapılar avuçla itiliyor; eller, bilekler ve kollar yenilendi (3.0.1)"
   ]
 }
