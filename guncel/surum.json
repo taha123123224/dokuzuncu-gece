@@ -1,23 +1,21 @@
 {
-  "surum": "3.0.0",
+  "surum": "3.1.1",
   "zorunlu": true,
-  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030000.pck",
-  "boyut": 637151364,
-  "sha256": "fd10ac621b3dc6240d8147146ac24d1974349e2571199f28dd511d7ebff374b4",
+  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030101.pck",
+  "boyut": 689945484,
+  "sha256": "dc45bb038a4330bc44d7834649594705261fa8250f30edff49081a2208d4a8fb",
   "fark": {
     "taban": "2.2.0",
-    "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030000f.pck",
-    "boyut": 251124804,
-    "sha256": "2c42c25411670c990ff703e41fec20b1af4e584812ed205470fb6cb69f2dedd5"
+    "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030101f.pck",
+    "boyut": 303929660,
+    "sha256": "5e70cae720968ecbd773f1623ff168fc34c40299876eab2d38540ffd1b5e3ae5"
   },
   "notlar": [
-    "Dedektifin elleri baştan yapıldı; kapıları artık elinle, kolundan tutup açıyorsun",
-    "Olay yeri baştan kuruldu: diz çöküp uzanıyor, örtüyü elinle kaldırıyorsun",
-    "Fener yakındaki yüzeyde beyaz patlamıyor, huzmesi yumuşadı",
-    "Korkunca geri kaçıyor, elini kaldırıyor, uzun süre titriyorsun",
-    "Canavarın teni yenilendi; beklemediğin yeni bir yerde çıkıyor",
-    "Yatış, bayılma ve kapı geçişleri kendi gözünden",
-    "Sesler duvar ve kapı ardından boğuk geliyor, odaya göre yankılanıyor",
-    "Boş oda zamanı gelmeden açılmıyor; olayları sıralama ekranı kolaylaştı"
+    "Elle kapı açma kaldırıldı; kapılar E ile doğrudan açılıyor",
+    "Güncellemeden sonra açılışta kapanma: hazırlık ekranı hafifletildi",
+    "Açılış yarım kalırsa oyun sonraki sefer o adımı atlayıp menüye giriyor",
+    "Canavarın gövdesi, saçı ve yüzü yenilendi",
+    "Dantelli tül perdeler, cilalı zeminler, renkli kitaplıklar",
+    "Bahçedeki ağaçlar baştan yapıldı, dışarının ışığı ve sisi düzeldi"
   ]
 }
