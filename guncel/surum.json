@@ -1,23 +1,21 @@
 {
-  "surum": "3.0.0",
+  "surum": "3.0.1",
   "zorunlu": true,
-  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030000.pck",
-  "boyut": 637151364,
-  "sha256": "fd10ac621b3dc6240d8147146ac24d1974349e2571199f28dd511d7ebff374b4",
+  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030001.pck",
+  "boyut": 680444280,
+  "sha256": "d5f22ea7f71b942f855273fdbae902e48c8d3d97088437817d9cc47fa4ee2c95",
   "fark": {
     "taban": "2.2.0",
-    "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030000f.pck",
-    "boyut": 251124804,
-    "sha256": "2c42c25411670c990ff703e41fec20b1af4e584812ed205470fb6cb69f2dedd5"
+    "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030001f.pck",
+    "boyut": 294307776,
+    "sha256": "7f11d5508b777428b5c95f4de1c4ff4284fdac23a0d12fea6833de81d6c84323"
   },
   "notlar": [
-    "Dedektifin elleri baştan yapıldı; kapıları artık elinle, kolundan tutup açıyorsun",
-    "Olay yeri baştan kuruldu: diz çöküp uzanıyor, örtüyü elinle kaldırıyorsun",
-    "Fener yakındaki yüzeyde beyaz patlamıyor, huzmesi yumuşadı",
-    "Korkunca geri kaçıyor, elini kaldırıyor, uzun süre titriyorsun",
-    "Canavarın teni yenilendi; beklemediğin yeni bir yerde çıkıyor",
-    "Yatış, bayılma ve kapı geçişleri kendi gözünden",
-    "Sesler duvar ve kapı ardından boğuk geliyor, odaya göre yankılanıyor",
-    "Boş oda zamanı gelmeden açılmıyor; olayları sıralama ekranı kolaylaştı"
+    "Kapılar artık avuçla itilerek açılıyor; el kapıyla birlikte dönüyor",
+    "Selim ve Elif'in elleri, bilekleri ve kolları baştan yapıldı",
+    "Kol her zaman omuza bağlı; dirsek boşlukta kalmıyor",
+    "Fener kapalıyken kapıyı iki elinle itiyorsun",
+    "Kilitli kapıya iki kez yükleniyorsun; açık kapıyı kolundan kapatıyorsun",
+    "Bodrum, çatı ve gizli kapı sahneleri de aynı hareketi kullanıyor"
   ]
 }
