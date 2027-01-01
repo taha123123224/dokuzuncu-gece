@@ -87,3 +87,8 @@ $('tamD').onclick = () => { const s = $('sahne'); (document.fullscreenElement ? 
 document.addEventListener('fullscreenchange', () => $('tamD').textContent = document.fullscreenElement ? 'Küçült' : 'Tam ekran');
 $('tur').addEventListener('keydown', e => { if (!tur) return; const k = e.key.toLowerCase(), y = { w: () => tur.ileri(1), arrowup: () => tur.ileri(1), s: () => tur.ileri(-1), arrowdown: () => tur.ileri(-1), a: () => tur.don(.35), arrowleft: () => tur.don(.35), d: () => tur.don(-.35), arrowright: () => tur.don(-.35), f: () => $('fenerD').click() }[k]; if (y) { e.preventDefault(); y(); } });
 }
+// Sürüm, boyut ve dosya özeti yayın sayfasından okunur: yeni sürüm çıkınca site kendiliğinden güncel kalır.
+if (!AYAR.paket) fetch('https://api.github.com/repos/taha123123224/dokuzuncu-gece/releases/latest').then(r => r.ok ? r.json() : Promise.reject()).then(y => {
+  const s = /\d+\.\d+(\.\d+)?/.exec(y.name || ''), k = (y.assets || []).find(a => a.name === 'Dokuzuncu_Gece_Kurulum.exe'); if (s) document.getElementById('surum').textContent = s[0];
+  if (k) { AYAR.boyut = (k.size / 1073741824).toFixed(1).replace('.', ',') + ' GB'; document.querySelectorAll('[data-boyut]').forEach(e => e.textContent = AYAR.boyut); if (/^sha256:/.test(k.digest || '')) document.getElementById('ozet').textContent = 'SHA-256: ' + k.digest.slice(7); }
+}).catch(() => {});
