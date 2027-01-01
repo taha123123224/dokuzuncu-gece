@@ -1,0 +1,48 @@
+name: Kurulumu güncelle
+# guncel/surum.json değişince indirme sayfasındaki kurulum dosyası en yeni sürümle yeniden yapılır.
+# Böylece siteden ya da GitHub'dan indiren oyuncu her zaman son sürümle başlar.
+on:
+  push:
+    branches: [main]
+    paths: [guncel/surum.json]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: kurulum
+  cancel-in-progress: true
+jobs:
+  kurulum:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      GH_TOKEN: ${{ github.token }}
+      AD: Dokuzuncu_Gece_Kurulum.exe
+    steps:
+      - uses: actions/checkout@v4
+      - name: Araçlar
+        run: sudo apt-get update -q && sudo apt-get install -y -q nsis p7zip-full && df -h .
+      - name: Var olan kurulumu aç
+        run: |
+          S=$(gh release view -R "$GITHUB_REPOSITORY" --json tagName -q .tagName); echo "ETIKET=$S" >> "$GITHUB_ENV"
+          echo "SURUM=$(jq -r .surum guncel/surum.json)" >> "$GITHUB_ENV"
+          gh release download "$S" -R "$GITHUB_REPOSITORY" -p "$AD"
+          mkdir -p kurulum/oyun kurulum/cikti; 7z x -y -okurulum/oyun "$AD" > /dev/null; rm -rf "$AD" kurulum/oyun/'$PLUGINSDIR' kurulum/oyun/Kaldir.exe kurulum/oyun/yama_*.pck
+          cd kurulum/oyun
+          echo "a07c23fc2fb0a5b02d7dde64dcac5b72ffeeee19b6b1074f813bbc432fce6779  DokuzuncuGece.pck
+          b6aa5ba5ea00b487cf20b43cf8ce3209c330c64a39dc1a29e4a53095341c60de  veri.pck
+          b923b9cf85a0e0665ef15325bef9318b8ba8d526752155c81fffdd0207e10792  doku4k.pck" | sed 's/^ *//' | sha256sum -c
+      - name: En yeni sürümü ekle
+        run: |
+          U=$(jq -r .fark.yama guncel/surum.json); H=$(jq -r .fark.sha256 guncel/surum.json)
+          curl -sSfL --retry 5 -o "kurulum/oyun/$(basename "$U")" "$U"
+          echo "$H  kurulum/oyun/$(basename "$U")" | sha256sum -c
+          sed "s/@SURUM@/$SURUM/" kurulum/BENIOKU.txt > kurulum/oyun/BENIOKU.txt; ls -la kurulum/oyun
+      - name: Kurulum dosyasını yap
+        run: cd kurulum && makensis -V2 -DSURUM="$SURUM" kur.nsi && ls -la cikti && 7z l "cikti/$AD" | tail -18
+      - name: Yayınla
+        run: |
+          test "$(stat -c %s "kurulum/cikti/$AD")" -gt 1200000000
+          test "$(stat -c %s "kurulum/cikti/$AD")" -lt 2100000000
+          gh release upload "$ETIKET" "kurulum/cikti/$AD" -R "$GITHUB_REPOSITORY" --clobber
+          gh release edit "$ETIKET" -R "$GITHUB_REPOSITORY" --title "Dokuzuncu Gece $SURUM" --latest

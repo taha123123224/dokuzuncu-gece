@@ -1,0 +1,55 @@
+DOKUZUNCU GECE  -  sürüm @SURUM@
+============================
+
+NASIL KURULUR
+Dokuzuncu_Gece_Kurulum.exe dosyasını aç. Oyunun tamamı içinde.
+
+NASIL AÇILIR
+Masaüstündeki ya da Başlat menüsündeki "Dokuzuncu Gece" kısayoluna bas.
+Kaldırmak için: Başlat > Dokuzuncu Gece > Oyunu kaldır.
+Kayıtların silinmez: eski sürümde açtığın bölümler burada da açıktır.
+
+Kulaklık tak, ışığı kapat.
+
+TUŞLAR
+W A S D    yürü            Shift   koş
+Fare       bak             C       çömel
+E          kullan, al      F       fener
+Q          mor ışık (yalnızca Olay Yeri bölümünde)
+H          ipucu iste      Tab     defter (belgeler, bulduklarım)
+Esc        duraklat
+Pencerede  E dışarı bak, sağ tuş yakından bak, E çekil
+Kamera kayıtlarında: A / D kamera değiştir, E işaretle
+
+GÖREVLER
+Sol üstte ne yapacağın yazar, yerini önce kendin ararsın.
+Bir süre bulamazsan oyun önce küçük bir ipucu, sonra daha açık bir ipucu,
+en son da işaret verir. Beklemek istemezsen H tuşuna bas.
+Ne kadar çabuk yardım geleceğini Ayarlar > Oyun > Yardım ile seçersin.
+
+BÖLÜMLER
+Taşınma, Birinci gece, İkinci gün, Dördüncü gece, Altıncı gece,
+Yedinci gece, Kasetler, Sekizinci gece, Dokuzuncu gece, Olay yeri,
+Kâbus, Dosya, Son kaset (üç farklı son)
+Açtığın bölümlere ana menüdeki "Bölümler" ile dönebilirsin.
+
+4K DOKULAR
+Kurulumla birlikte gelir, 4 GB ekran kartı belleği ister. Kapatmak için:
+Ayarlar > Görüntü > Doku kalitesi > 2K, sonra oyunu yeniden aç.
+
+KASARSA
+Oyun akıcılığı kendisi ayarlar: kare hızı düşerse çözünürlüğü biraz indirir.
+(Ayarlar > Otomatik akıcılık)
+Yine kasarsa Ayarlar > Görüntü > Grafik kalitesi: Orta ya da Düşük yap,
+Doku kalitesini de 2K yap.
+"Yüksek" ve "En yüksek" güçlü ekran kartı ister.
+Kare hızını görmek için: Ayarlar > Kare hızı göstergesi > Açık.
+Oyun, exe'nin yanına performans.txt yazar. Kasma olursa bu dosyayı gönder.
+
+SESLENDİRME
+"sesler" klasörüne e01.mp3, k01.mp3 gibi adlarla ses dosyası koyarsan
+oyun bunları kendiliğinden çalar. Ses yoksa altyazı görünür.
+
+UYARI
+Bu oyunda kan, karanlık, ani ses ve ani görüntü var. Yanıp sönen ışık var;
+ışığa duyarlı epilepsisi olanlar oynamasın.

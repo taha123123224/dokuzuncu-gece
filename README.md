@@ -6,7 +6,7 @@ Türkçe, hikâyeli korku oyunu. Windows 10 ve 11 (64 bit).
 
 **[Oyunu indir](https://github.com/taha123123224/dokuzuncu-gece/releases/latest/download/Dokuzuncu_Gece_Kurulum.exe)**
 
-2.0 kuruluysa **[güncelleme dosyası](https://github.com/taha123123224/dokuzuncu-gece/releases/latest/download/Dokuzuncu_Gece_Guncelleme.exe)** yeter.
+Bu bağlantı her zaman en yeni sürümü verir. Oyun kuruluysa bir şey indirmen gerekmez, güncelleme oyunun içinde çıkar.
 
 Dosyayı indir, çift tıkla, kur. Oyunun tamamı bu tek dosyanın içinde.
 
