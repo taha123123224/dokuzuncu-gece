@@ -1,19 +1,23 @@
 {
-  "surum": "3.1.3",
+  "surum": "3.2.0",
   "zorunlu": true,
-  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030103.pck",
-  "boyut": 683032312,
-  "sha256": "0fadab70360aef2ec0df7dc79253efae78b124c157a8a05ff8636c3a5cf19310",
+  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030200.pck",
+  "boyut": 710295440,
+  "sha256": "b4c231a8cfac5edd18d04fa53a711917d606f09285312362a4fd9c3012d57959",
   "fark": {
     "taban": "2.2.0",
-    "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030103f.pck",
-    "boyut": 297020064,
-    "sha256": "bd2a75ae2514b07e46e7c3de7a96c74b2fe624ea478c2b2a3fba58c9f670aab7"
+    "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030200f.pck",
+    "boyut": 338488892,
+    "sha256": "15cb530955fc8cabd5880f2d901db3d41c1f0dd3d89182abdcfb278442d0a68c"
   },
   "notlar": [
-    "Giriş filminin başında oyunun kapanması düzeltildi",
-    "Açılış hazırlığı ekran kartını zorlamıyor",
-    "Uzanan el oyundan tamamen kaldırıldı",
-    "Merdivende havada duran parça kaldırıldı"
+    "Giriş filmi yenilendi: eller direksiyonda sabit, fener yavaşça çıkarılıyor, yağmur ve şimşek daha gerçekçi",
+    "Bodrum girişi bodrumun kendi merdiveniyle aynı oldu, kuyunun dibi artık görünmüyor",
+    "Kazan dairesi baştan yapıldı: perçinli kazan, borular, basınç saati ve kibritle yakma sahnesi",
+    "Demir kapıda gerçek bir asma kilit var, tekerlekleri yakından çeviriyorsun",
+    "Canavar kapıların arkasından çıkabiliyor. Arkana bakınca kimse yok, önüne dönünce dikkat et",
+    "Bahçe yenilendi: kargalar, mezar taşları, çamaşırlar. Kömürlükteki çıkış ve vinç de yeni",
+    "Takılan kameraların kaydı monitörlerde dönüyor. Dosya kâğıtları ve günlükler yenilendi",
+    "Elinde kutu varken E ile başka kutuyla değiştirebiliyorsun. Yürüyüş ve nefes daha doğal"
   ]
 }
