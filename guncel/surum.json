@@ -1,23 +1,21 @@
 {
-  "surum": "3.2.1",
-  "zorunlu": true,
-  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030201.pck",
-  "boyut": 710245604,
-  "sha256": "7418965e92ea46e056f7d8b671dff1c9508d280c7a6eb057b5644d71c7cefb6f",
-  "fark": {
-    "taban": "2.2.0",
-    "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030201f.pck",
-    "boyut": 338549000,
-    "sha256": "d49658bbd9fd899ca2799ef67e5381aaaf941ca915a1d40332ddb91857d06703"
-  },
-  "notlar": [
-    "Çatı katı zorlaştı: bebekler sen bakmayınca daha hızlı ve daha sık geliyor",
-    "Giriş filmi yenilendi: eller direksiyonda sabit, fener yavaşça çıkarılıyor, yağmur ve şimşek daha gerçekçi",
-    "Bodrum girişi bodrumun kendi merdiveniyle aynı oldu, kuyunun dibi artık görünmüyor",
-    "Kazan dairesi baştan yapıldı: perçinli kazan, borular, basınç saati ve kibritle yakma sahnesi",
-    "Demir kapıda gerçek bir asma kilit var, tekerlekleri yakından çeviriyorsun",
-    "Canavar kapıların arkasından çıkabiliyor. Arkana bakınca kimse yok, önüne dönünce dikkat et",
-    "Bahçe yenilendi: kargalar, mezar taşları, çamaşırlar. Kömürlükteki çıkış ve vinç de yeni",
-    "Takılan kameraların kaydı monitörlerde dönüyor. Dosya kâğıtları ve günlükler yenilendi"
-  ]
+ "surum": "3.2.2",
+ "zorunlu": true,
+ "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030202.pck",
+ "boyut": 710270948,
+ "sha256": "d91c6d1cf5893680d634f8d01d47c3119ef995eb2b8bfc37f629719cfea364a7",
+ "fark": {
+  "taban": "2.2.0",
+  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030202f.pck",
+  "boyut": 338574344,
+  "sha256": "a07d5657b510c4a1af214247f44508d7c634e925d28745efe9e49edc6421b9aa"
+ },
+ "notlar": [
+  "Güncelleme ekranı yenilendi",
+  "Yeni sürüm oyun açıkken de hemen haber veriliyor",
+  "Güncelleme bitince kaldığın bölümden devam ediyorsun",
+  "Bodrum girişi, kazan dairesi ve asma kilit yenilendi",
+  "Çatı katındaki bebekler daha hızlı",
+  "Canavar kapıların arkasından çıkabiliyor"
+ ]
 }
