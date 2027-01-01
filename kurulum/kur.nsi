@@ -11,7 +11,7 @@ OutFile "cikti/Dokuzuncu_Gece_Kurulum.exe"
 InstallDir "$LOCALAPPDATA\Programs\Dokuzuncu Gece"
 InstallDirRegKey HKCU "Software\DokuzuncuGece" "Yer"
 RequestExecutionLevel user
-SetCompressor /SOLID lzma
+SetCompressor lzma ; /SOLID olmaz: acilmis toplam 2 GB sinirini asiyor
 SetCompressorDictSize 128
 BrandingText "Dokuzuncu Gece ${SURUM}"
 VIProductVersion "${SURUM}.0"
