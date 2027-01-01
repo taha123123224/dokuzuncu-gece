@@ -12,6 +12,13 @@ concurrency:
   group: kurulum
   cancel-in-progress: true
 jobs:
+  haber: # oyun yeni sürümü buradan saniyeler içinde öğrenir (raw adresi 5 dakika bekletiyor)
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: gh release upload "$(gh release view --json tagName -q .tagName)" guncel/surum.json --clobber
   kurulum:
     runs-on: ubuntu-latest
     timeout-minutes: 90
