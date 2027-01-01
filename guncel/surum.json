@@ -1,21 +1,21 @@
 {
-  "surum": "3.1.1",
+  "surum": "3.1.2",
   "zorunlu": true,
-  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030101.pck",
-  "boyut": 689945484,
-  "sha256": "dc45bb038a4330bc44d7834649594705261fa8250f30edff49081a2208d4a8fb",
+  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030102.pck",
+  "boyut": 692447204,
+  "sha256": "fcaee6d7eeec8ff33d112bd46d6be2dc9bb278b996077aaa38941b2caf16cff0",
   "fark": {
     "taban": "2.2.0",
-    "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030101f.pck",
-    "boyut": 303929660,
-    "sha256": "5e70cae720968ecbd773f1623ff168fc34c40299876eab2d38540ffd1b5e3ae5"
+    "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030102f.pck",
+    "boyut": 306431380,
+    "sha256": "aee2620e923048dd8ee9ea88a61b367cb200883bb3e2b1c8b5507ef737eb2263"
   },
   "notlar": [
-    "Elle kapı açma kaldırıldı; kapılar E ile doğrudan açılıyor",
-    "Güncellemeden sonra açılışta kapanma: hazırlık ekranı hafifletildi",
-    "Açılış yarım kalırsa oyun sonraki sefer o adımı atlayıp menüye giriyor",
-    "Canavarın gövdesi, saçı ve yüzü yenilendi",
-    "Dantelli tül perdeler, cilalı zeminler, renkli kitaplıklar",
-    "Bahçedeki ağaçlar baştan yapıldı, dışarının ışığı ve sisi düzeldi"
+    "Giriş filmi: direksiyon ve telsiz ele tam oturuyor, eller baştan yapıldı",
+    "Selim'in ceketi, omzu, dirseği ve bileği pürüzsüz; kolları doğal bükülüyor",
+    "Filmde kapı kendiliğinden açılıyor, Selim doğrudan içeri giriyor",
+    "Eve girişteki olay yeri şeridi kaldırıldı",
+    "Kerem'le konuşurken ekrana el çıkmıyor",
+    "Uyumadan önce fener sönüyor"
   ]
 }
