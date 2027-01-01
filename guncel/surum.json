@@ -1,21 +1,19 @@
 {
-  "surum": "3.1.2",
+  "surum": "3.1.3",
   "zorunlu": true,
-  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030102.pck",
-  "boyut": 692447204,
-  "sha256": "fcaee6d7eeec8ff33d112bd46d6be2dc9bb278b996077aaa38941b2caf16cff0",
+  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030103.pck",
+  "boyut": 683032312,
+  "sha256": "0fadab70360aef2ec0df7dc79253efae78b124c157a8a05ff8636c3a5cf19310",
   "fark": {
     "taban": "2.2.0",
-    "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030102f.pck",
-    "boyut": 306431380,
-    "sha256": "aee2620e923048dd8ee9ea88a61b367cb200883bb3e2b1c8b5507ef737eb2263"
+    "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030103f.pck",
+    "boyut": 297020064,
+    "sha256": "bd2a75ae2514b07e46e7c3de7a96c74b2fe624ea478c2b2a3fba58c9f670aab7"
   },
   "notlar": [
-    "Giriş filmi: direksiyon ve telsiz ele tam oturuyor, eller baştan yapıldı",
-    "Selim'in ceketi, omzu, dirseği ve bileği pürüzsüz; kolları doğal bükülüyor",
-    "Filmde kapı kendiliğinden açılıyor, Selim doğrudan içeri giriyor",
-    "Eve girişteki olay yeri şeridi kaldırıldı",
-    "Kerem'le konuşurken ekrana el çıkmıyor",
-    "Uyumadan önce fener sönüyor"
+    "Giriş filminin başında oyunun kapanması düzeltildi",
+    "Açılış hazırlığı ekran kartını zorlamıyor",
+    "Uzanan el oyundan tamamen kaldırıldı",
+    "Merdivende havada duran parça kaldırıldı"
   ]
 }
