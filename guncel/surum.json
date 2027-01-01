@@ -1,23 +1,23 @@
 {
-  "surum": "3.2.0",
+  "surum": "3.2.1",
   "zorunlu": true,
-  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030200.pck",
-  "boyut": 710295440,
-  "sha256": "b4c231a8cfac5edd18d04fa53a711917d606f09285312362a4fd9c3012d57959",
+  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030201.pck",
+  "boyut": 710245604,
+  "sha256": "7418965e92ea46e056f7d8b671dff1c9508d280c7a6eb057b5644d71c7cefb6f",
   "fark": {
     "taban": "2.2.0",
-    "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030200f.pck",
-    "boyut": 338488892,
-    "sha256": "15cb530955fc8cabd5880f2d901db3d41c1f0dd3d89182abdcfb278442d0a68c"
+    "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030201f.pck",
+    "boyut": 338549000,
+    "sha256": "d49658bbd9fd899ca2799ef67e5381aaaf941ca915a1d40332ddb91857d06703"
   },
   "notlar": [
+    "Çatı katı zorlaştı: bebekler sen bakmayınca daha hızlı ve daha sık geliyor",
     "Giriş filmi yenilendi: eller direksiyonda sabit, fener yavaşça çıkarılıyor, yağmur ve şimşek daha gerçekçi",
     "Bodrum girişi bodrumun kendi merdiveniyle aynı oldu, kuyunun dibi artık görünmüyor",
     "Kazan dairesi baştan yapıldı: perçinli kazan, borular, basınç saati ve kibritle yakma sahnesi",
     "Demir kapıda gerçek bir asma kilit var, tekerlekleri yakından çeviriyorsun",
     "Canavar kapıların arkasından çıkabiliyor. Arkana bakınca kimse yok, önüne dönünce dikkat et",
     "Bahçe yenilendi: kargalar, mezar taşları, çamaşırlar. Kömürlükteki çıkış ve vinç de yeni",
-    "Takılan kameraların kaydı monitörlerde dönüyor. Dosya kâğıtları ve günlükler yenilendi",
-    "Elinde kutu varken E ile başka kutuyla değiştirebiliyorsun. Yürüyüş ve nefes daha doğal"
+    "Takılan kameraların kaydı monitörlerde dönüyor. Dosya kâğıtları ve günlükler yenilendi"
   ]
 }
