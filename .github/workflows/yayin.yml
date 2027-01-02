@@ -1,0 +1,24 @@
+name: Oyunu yayınla
+# parcalar dalındaki parçaları tek kurulum dosyasında birleştirir ve Releases bölümüne koyar
+on:
+  push:
+    branches: [parcalar]
+permissions:
+  contents: write
+jobs:
+  yayin:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Birleştir ve doğrula
+        run: |
+          for d in parca/*.00; do t=$(basename "${d%.00}"); cat "parca/$t."[0-9][0-9] > "$t"; rm -f "parca/$t."[0-9][0-9]; done
+          sha256sum -c parca/SHA256.txt
+      - name: Yayınla
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          S=$(cat parca/SURUM.txt)
+          gh release view "$S" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create "$S" -R "$GITHUB_REPOSITORY" --target main --title "Dokuzuncu Gece ${S#v}" --notes-file parca/NOT.md
+          gh release upload "$S" $(awk '{print $2}' parca/SHA256.txt) -R "$GITHUB_REPOSITORY" --clobber
