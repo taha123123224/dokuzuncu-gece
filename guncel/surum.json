@@ -1,19 +1,20 @@
 {
- "surum": "3.3.1",
+ "surum": "3.3.2",
  "zorunlu": true,
- "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030301.pck",
- "boyut": 850215828,
- "sha256": "5b9d75ea46c441def17a6f137a639de939ac947c3273a3bfd02178e23797119d",
+ "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030302.pck",
+ "boyut": 850302164,
+ "sha256": "44092f9080732cca403b4215bfa3b3d012bff81528824606804c858959b5441c",
  "fark": {
   "taban": "2.2.0",
-  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030301f.pck",
-  "boyut": 497111088,
-  "sha256": "e56becd031f9b418027ca4f52346e29965dc5ade4a8228bb41cf06c2bab28d59"
+  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030302f.pck",
+  "boyut": 497198664,
+  "sha256": "96e446651699dac2396f7fbf8e1e4f64367a41475e6e7317e3d7f19ca0edc5de"
  },
  "notlar": [
-  "Oyunun sonu baştan çekildi: yeni final sahnesi",
-  "Yeni son söz ve ikinci sezon tanıtımı",
-  "Jenerikten sonra kısa bir sürpriz",
-  "Bahçe kapısı artık doğru menteşeden açılıyor"
+  "Yeni oyunda ekranın gitmesi düzeltildi",
+  "Ekran kartı belleği kullanımı 4 GB kartlarda yaklaşık yarıya indi",
+  "Doku kalitesi ekran kartına göre kendiliğinden seçiliyor",
+  "OBS ile kayıt ve yayın için yer açıldı",
+  "Oyunun sonu baştan çekildi"
  ]
 }
