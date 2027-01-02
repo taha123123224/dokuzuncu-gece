@@ -1,22 +1,19 @@
 {
- "surum": "3.3.0",
+ "surum": "3.3.1",
  "zorunlu": true,
- "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030300.pck",
- "boyut": 849692620,
- "sha256": "cdf078f1a2027fe8ca95962f169ba15a5f8b8c4c0660c47a1ea3042223f42735",
+ "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030301.pck",
+ "boyut": 850215828,
+ "sha256": "5b9d75ea46c441def17a6f137a639de939ac947c3273a3bfd02178e23797119d",
  "fark": {
   "taban": "2.2.0",
-  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030300f.pck",
-  "boyut": 496587880,
-  "sha256": "e03aacfa9fd921db30de1fa181bbfb5d50188fbcf615bc94318d105d9cf310a3"
+  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030301f.pck",
+  "boyut": 497111088,
+  "sha256": "e56becd031f9b418027ca4f52346e29965dc5ade4a8228bb41cf06c2bab28d59"
  },
  "notlar": [
-  "Her bölümde 2 ipucu hakkı, sonra bekleme süresi",
-  "Yeni sokak: asfalt, kaldırım taşları, direkler, evler",
-  "Kâbus ve bodrum yenilendi",
-  "Aranan eşyalar hafifçe parlıyor, yeni anahtarlar",
-  "Elif'in yeni kıyafeti, yeni kargalar",
-  "Oyunun sonuna yeni sahne",
-  "Yeni yön işaretleri ve ortam sesleri"
+  "Oyunun sonu baştan çekildi: yeni final sahnesi",
+  "Yeni son söz ve ikinci sezon tanıtımı",
+  "Jenerikten sonra kısa bir sürpriz",
+  "Bahçe kapısı artık doğru menteşeden açılıyor"
  ]
 }
