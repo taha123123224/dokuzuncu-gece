@@ -1,21 +1,22 @@
 {
- "surum": "3.2.2",
+ "surum": "3.3.0",
  "zorunlu": true,
- "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030202.pck",
- "boyut": 710270948,
- "sha256": "d91c6d1cf5893680d634f8d01d47c3119ef995eb2b8bfc37f629719cfea364a7",
+ "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030300.pck",
+ "boyut": 849692620,
+ "sha256": "cdf078f1a2027fe8ca95962f169ba15a5f8b8c4c0660c47a1ea3042223f42735",
  "fark": {
   "taban": "2.2.0",
-  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030202f.pck",
-  "boyut": 338574344,
-  "sha256": "a07d5657b510c4a1af214247f44508d7c634e925d28745efe9e49edc6421b9aa"
+  "yama": "https://github.com/taha123123224/dokuzuncu-gece/releases/download/v2.1/yama_030300f.pck",
+  "boyut": 496587880,
+  "sha256": "e03aacfa9fd921db30de1fa181bbfb5d50188fbcf615bc94318d105d9cf310a3"
  },
  "notlar": [
-  "Güncelleme ekranı yenilendi",
-  "Yeni sürüm oyun açıkken de hemen haber veriliyor",
-  "Güncelleme bitince kaldığın bölümden devam ediyorsun",
-  "Bodrum girişi, kazan dairesi ve asma kilit yenilendi",
-  "Çatı katındaki bebekler daha hızlı",
-  "Canavar kapıların arkasından çıkabiliyor"
+  "Her bölümde 2 ipucu hakkı, sonra bekleme süresi",
+  "Yeni sokak: asfalt, kaldırım taşları, direkler, evler",
+  "Kâbus ve bodrum yenilendi",
+  "Aranan eşyalar hafifçe parlıyor, yeni anahtarlar",
+  "Elif'in yeni kıyafeti, yeni kargalar",
+  "Oyunun sonuna yeni sahne",
+  "Yeni yön işaretleri ve ortam sesleri"
  ]
 }
